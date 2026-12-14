@@ -1,0 +1,126 @@
+<svg width="569pt" height="384pt"
+ viewBox="0.00 0.00 569.00 384.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 370.76)">
+<title>Project workflow</title>
+<polygon fill="#f7fafc" stroke="none" points="-12.96,12.96 -12.96,-370.76 555.83,-370.76 555.83,12.96 -12.96,12.96"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M364.28,-357.8C364.28,-357.8 224.17,-357.8 224.17,-357.8 218.17,-357.8 212.17,-351.8 212.17,-345.8 212.17,-345.8 212.17,-333.8 212.17,-333.8 212.17,-327.8 218.17,-321.8 224.17,-321.8 224.17,-321.8 364.28,-321.8 364.28,-321.8 370.28,-321.8 376.28,-327.8 376.28,-333.8 376.28,-333.8 376.28,-345.8 376.28,-345.8 376.28,-351.8 370.28,-357.8 364.28,-357.8"/>
+<text xml:space="preserve" text-anchor="middle" x="294.23" y="-335.6" font-family="Arial" font-size="14.00" fill="#17394c">App owner and target</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#174761" stroke="#174761" stroke-width="1.3" d="M349.09,-298.8C349.09,-298.8 239.36,-298.8 239.36,-298.8 233.36,-298.8 227.36,-292.8 227.36,-286.8 227.36,-286.8 227.36,-274.8 227.36,-274.8 227.36,-268.8 233.36,-262.8 239.36,-262.8 239.36,-262.8 349.09,-262.8 349.09,-262.8 355.09,-262.8 361.09,-268.8 361.09,-274.8 361.09,-274.8 361.09,-286.8 361.09,-286.8 361.09,-292.8 355.09,-298.8 349.09,-298.8"/>
+<text xml:space="preserve" text-anchor="middle" x="294.23" y="-276.6" font-family="Arial" font-size="14.00" fill="white">Delivery channel</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M294.23,-321.39C294.23,-317.08 294.23,-312.37 294.23,-307.75"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="296.61,-308.02 294.23,-301.22 291.85,-308.02 296.61,-308.02"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M196.45,-226.4C196.45,-226.4 12,-226.4 12,-226.4 6,-226.4 0,-220.4 0,-214.4 0,-214.4 0,-202.4 0,-202.4 0,-196.4 6,-190.4 12,-190.4 12,-190.4 196.45,-190.4 196.45,-190.4 202.45,-190.4 208.45,-196.4 208.45,-202.4 208.45,-202.4 208.45,-214.4 208.45,-214.4 208.45,-220.4 202.45,-226.4 196.45,-226.4"/>
+<text xml:space="preserve" text-anchor="middle" x="104.23" y="-204.2" font-family="Arial" font-size="14.00" fill="#17394c">Enterprise App Management</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M246.77,-262.22C220.47,-252.47 187.63,-240.3 160.1,-230.1"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="160.93,-227.87 153.72,-227.74 159.27,-232.33 160.93,-227.87"/>
+<text xml:space="preserve" text-anchor="middle" x="236.93" y="-241" font-family="Arial" font-size="12.00" fill="#245778">Catalog</text>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M345.6,-226.4C345.6,-226.4 242.85,-226.4 242.85,-226.4 236.85,-226.4 230.85,-220.4 230.85,-214.4 230.85,-214.4 230.85,-202.4 230.85,-202.4 230.85,-196.4 236.85,-190.4 242.85,-190.4 242.85,-190.4 345.6,-190.4 345.6,-190.4 351.6,-190.4 357.6,-196.4 357.6,-202.4 357.6,-202.4 357.6,-214.4 357.6,-214.4 357.6,-220.4 351.6,-226.4 345.6,-226.4"/>
+<text xml:space="preserve" text-anchor="middle" x="294.23" y="-204.2" font-family="Arial" font-size="14.00" fill="#17394c">Win32 package</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M294.23,-262.4C294.23,-254.21 294.23,-244.29 294.23,-235.25"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="296.61,-235.52 294.23,-228.72 291.85,-235.52 296.61,-235.52"/>
+<text xml:space="preserve" text-anchor="middle" x="314.9" y="-241" font-family="Arial" font-size="12.00" fill="#245778">Custom</text>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M530.87,-226.4C530.87,-226.4 391.59,-226.4 391.59,-226.4 385.59,-226.4 379.59,-220.4 379.59,-214.4 379.59,-214.4 379.59,-202.4 379.59,-202.4 379.59,-196.4 385.59,-190.4 391.59,-190.4 391.59,-190.4 530.87,-190.4 530.87,-190.4 536.87,-190.4 542.87,-196.4 542.87,-202.4 542.87,-202.4 542.87,-214.4 542.87,-214.4 542.87,-220.4 536.87,-226.4 530.87,-226.4"/>
+<text xml:space="preserve" text-anchor="middle" x="461.23" y="-204.2" font-family="Arial" font-size="14.00" fill="#17394c">Reviewed WinGet list</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M335.94,-262.22C358.85,-252.56 387.42,-240.51 411.49,-230.37"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="412.18,-232.66 417.52,-227.83 410.33,-228.27 412.18,-232.66"/>
+<text xml:space="preserve" text-anchor="middle" x="427.04" y="-241" font-family="Arial" font-size="12.00" fill="#245778">Maintenance</text>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M348.7,-167.4C348.7,-167.4 239.75,-167.4 239.75,-167.4 233.75,-167.4 227.75,-161.4 227.75,-155.4 227.75,-155.4 227.75,-143.4 227.75,-143.4 227.75,-137.4 233.75,-131.4 239.75,-131.4 239.75,-131.4 348.7,-131.4 348.7,-131.4 354.7,-131.4 360.7,-137.4 360.7,-143.4 360.7,-143.4 360.7,-155.4 360.7,-155.4 360.7,-161.4 354.7,-167.4 348.7,-167.4"/>
+<text xml:space="preserve" text-anchor="middle" x="294.23" y="-145.2" font-family="Arial" font-size="14.00" fill="#17394c">Pilot assignment</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M163.04,-189.76C183.35,-183.66 206.25,-176.79 227.17,-170.52"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="227.83,-172.8 233.66,-168.57 226.46,-168.24 227.83,-172.8"/>
+</g>
+
+<g id="edge6" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M294.23,-189.99C294.23,-185.68 294.23,-180.97 294.23,-176.35"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="296.61,-176.62 294.23,-169.82 291.85,-176.62 296.61,-176.62"/>
+</g>
+
+<g id="edge7" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M409.76,-189.83C392.14,-183.82 372.28,-177.04 354.06,-170.82"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="355.02,-168.64 347.82,-168.69 353.48,-173.14 355.02,-168.64"/>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#174761" stroke="#174761" stroke-width="1.3" d="M378.28,-108.4C378.28,-108.4 210.17,-108.4 210.17,-108.4 204.17,-108.4 198.17,-102.4 198.17,-96.4 198.17,-96.4 198.17,-84.4 198.17,-84.4 198.17,-78.4 204.17,-72.4 210.17,-72.4 210.17,-72.4 378.28,-72.4 378.28,-72.4 384.28,-72.4 390.28,-78.4 390.28,-84.4 390.28,-84.4 390.28,-96.4 390.28,-96.4 390.28,-102.4 384.28,-108.4 378.28,-108.4"/>
+<text xml:space="preserve" text-anchor="middle" x="294.23" y="-86.2" font-family="Arial" font-size="14.00" fill="white">Detection matches intent?</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M294.23,-130.99C294.23,-126.68 294.23,-121.97 294.23,-117.35"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="296.61,-117.62 294.23,-110.82 291.85,-117.62 296.61,-117.62"/>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#d8f2ee" stroke="#a8c2d4" stroke-width="1.3" d="M267.83,-36C267.83,-36 124.62,-36 124.62,-36 118.62,-36 112.62,-30 112.62,-24 112.62,-24 112.62,-12 112.62,-12 112.62,-6 118.62,0 124.62,0 124.62,0 267.83,0 267.83,0 273.83,0 279.83,-6 279.83,-12 279.83,-12 279.83,-24 279.83,-24 279.83,-30 273.83,-36 267.83,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="196.23" y="-13.8" font-family="Arial" font-size="14.00" fill="#17394c">Expand after user test</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M269.75,-71.82C257,-62.66 241.28,-51.36 227.64,-41.57"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="229.36,-39.87 222.45,-37.84 226.59,-43.74 229.36,-39.87"/>
+<text xml:space="preserve" text-anchor="middle" x="264.34" y="-50.6" font-family="Arial" font-size="12.00" fill="#245778">Yes</text>
+</g>
+
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#d8f2ee" stroke="#a8c2d4" stroke-width="1.3" d="M470.84,-36C470.84,-36 313.61,-36 313.61,-36 307.61,-36 301.61,-30 301.61,-24 301.61,-24 301.61,-12 301.61,-12 301.61,-6 307.61,0 313.61,0 313.61,0 470.84,0 470.84,0 476.84,0 482.84,-6 482.84,-12 482.84,-12 482.84,-24 482.84,-24 482.84,-30 476.84,-36 470.84,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="392.23" y="-13.8" font-family="Arial" font-size="14.00" fill="#17394c">Inspect context and logs</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>G&#45;&gt;I</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M318.7,-71.82C331.45,-62.66 347.18,-51.36 360.81,-41.57"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="361.87,-43.74 366,-37.84 359.09,-39.87 361.87,-43.74"/>
+<text xml:space="preserve" text-anchor="middle" x="359.67" y="-50.6" font-family="Arial" font-size="12.00" fill="#245778">No</text>
+</g>
+</g>
+</svg>

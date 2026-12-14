@@ -1,0 +1,38 @@
+[
+  {
+    "Application": "Browser",
+    "Channel": "Catalog",
+    "Evidence": "Present",
+    "Action": "Detected"
+  },
+  {
+    "Application": "Reader",
+    "Channel": "Win32",
+    "Evidence": "Absent",
+    "Action": "Check patch target"
+  },
+  {
+    "Application": "Support link",
+    "Channel": "Win32",
+    "Evidence": "Absent",
+    "Action": "Context mismatch"
+  },
+  {
+    "Application": "Archive utility",
+    "Channel": "WinGet",
+    "Evidence": "Present",
+    "Action": "Recheck after restart"
+  },
+  {
+    "Application": "VPN client",
+    "Channel": "Win32",
+    "Evidence": "Partial",
+    "Action": "Inspect detection"
+  },
+  {
+    "Application": "Code editor",
+    "Channel": "WinGet",
+    "Evidence": "Unknown",
+    "Action": "Await check-in"
+  }
+]

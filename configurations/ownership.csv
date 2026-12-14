@@ -1,0 +1,5 @@
+PackageId,Scope,Owner
+7zip.7zip,Machine,WinGet
+Google.Chrome,Machine,Catalog
+Microsoft.Edge,Machine,Vendor
+Microsoft.VisualStudioCode,User,WinGet

@@ -1,0 +1,7 @@
+App,Channel,Scope,Context,ExitCode,Detection,Fresh
+Browser,Catalog,Machine,System,0,Present,Yes
+Reader,Win32,Machine,System,1642,Absent,Yes
+Support link,Win32,User,System,0,Absent,Yes
+Archive utility,WinGet,Machine,System,3010,Present,Yes
+VPN client,Win32,Machine,System,0,Partial,Yes
+Code editor,WinGet,User,User,,Unknown,No
